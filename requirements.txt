@@ -1,0 +1,9 @@
+pandas
+numpy
+tqdm
+transformers
+peft
+bitsandbytes
+accelerate
+sentencepiece
+kaggle

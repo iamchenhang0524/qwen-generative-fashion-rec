@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# Data
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
+
+# Outputs
+outputs/qwen_lora/
+outputs/qwen_lora_id_only/
+outputs/qwen_lora_id_type/
+outputs/qwen_lora_id_type_color/
+outputs/checkpoints/
+outputs/*.bin
+outputs/*.pt
+outputs/*.pth
+outputs/*.safetensors
+
+# Keep metrics
+!outputs/*.json
+
+# Local models / caches
+models/
+.cache/
+huggingface/
+hf_home/
+
+# Secrets
+.env
+*.env
+kaggle.json
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.vscode/
